@@ -1,0 +1,231 @@
+.login-pantalla {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 24px;
+  box-sizing: border-box;
+  background: #f3f5f9;
+  color: #162033;
+}
+
+.login-tarjeta {
+  display: grid;
+  gap: 12px;
+  width: min(100%, 400px);
+  padding: 32px;
+  box-sizing: border-box;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 10px 30px #16203320;
+  text-align: left;
+}
+
+.login-tarjeta h1 {
+  margin: 0 0 8px;
+  color: inherit;
+  font-size: 1.75rem;
+}
+
+.login-tarjeta input {
+  padding: 11px 12px;
+  border: 1px solid #aab5c5;
+  border-radius: 8px;
+  background: #fff;
+  color: #162033;
+  font: inherit;
+}
+
+.login-tarjeta button {
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: #2455c3;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-tarjeta button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.login-error {
+  margin: 0;
+  color: #a52121;
+}
+
+#root:has(.login-pantalla) {
+  width: 100%;
+  max-width: none;
+  min-height: 100dvh;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.login-pantalla {
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  background: #f7f9fd;
+  color: #152544;
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+}
+
+.login-con-marca {
+  grid-template-columns: minmax(0, 46fr) minmax(0, 54fr);
+}
+
+.login-marca {
+  align-self: stretch;
+  justify-self: stretch;
+  display: grid;
+  place-items: center;
+  padding: 32px;
+  background:
+    radial-gradient(ellipse at 85% 100%, #345acc, transparent 58%),
+    radial-gradient(ellipse at 10% 0%, #254592, transparent 58%),
+    #101e43;
+  color: #fff;
+  font-size: clamp(2rem, 6vw, 5rem);
+  font-weight: 800;
+  letter-spacing: -0.07em;
+}
+
+.login-marca-punto {
+  color: #a8bdff;
+}
+
+.login-tarjeta {
+  display: grid;
+  gap: 12px;
+  width: min(calc(100% - 40px), 440px);
+  margin: 32px 0;
+  padding: clamp(24px, 4vw, 44px);
+  box-sizing: border-box;
+  border: 1px solid #e0e7f2;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 20px 60px #15254412;
+  text-align: left;
+}
+
+.login-tarjeta h1 {
+  margin: 0 0 16px;
+  color: inherit;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+}
+
+.login-tarjeta label {
+  font-size: 0.925rem;
+  font-weight: 650;
+}
+
+.login-tarjeta input {
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 12px 14px;
+  box-sizing: border-box;
+  border: 1px solid #c7d2e5;
+  border-radius: 10px;
+  background: #f8faff;
+  color: #152544;
+  font: inherit;
+}
+
+.login-tarjeta label:not(:first-of-type) {
+  margin-top: 6px;
+}
+
+.login-tarjeta button {
+  min-height: 48px;
+  margin-top: 10px;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 10px;
+  background: #2348b5;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.login-tarjeta button:hover:enabled {
+  background: #19378f;
+}
+
+.login-tarjeta :is(input, button):focus-visible {
+  outline: 3px solid #5477e1;
+  outline-offset: 3px;
+}
+
+.login-tarjeta button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.login-error {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #fff0ef;
+  color: #9f2020;
+  font-size: 0.925rem;
+}
+
+@media (max-width: 700px) {
+  .login-con-marca {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+  }
+
+  .login-marca {
+    min-height: 150px;
+    box-sizing: border-box;
+  }
+}
+.login-pantalla {
+  background: #f5f0fa;
+  color: #30203f;
+}
+
+.login-marca {
+  background:
+    radial-gradient(ellipse at 85% 95%, #8855c4, transparent 58%),
+    radial-gradient(ellipse at 12% 8%, #69429b, transparent 55%),
+    #2d1745;
+}
+
+.login-marca-punto {
+  color: #dfbfff;
+}
+
+.login-tarjeta {
+  background: #fff;
+  border-color: #e8ddf2;
+  box-shadow: 0 24px 64px #42255f1a;
+}
+
+.login-tarjeta input {
+  background: #faf7fd;
+  border-color: #d4c4e3;
+  color: #30203f;
+}
+
+.login-tarjeta button {
+  background: #6c369f;
+}
+
+.login-tarjeta button:hover:enabled {
+  background: #54277e;
+}
+
+.login-tarjeta :is(input, button):focus-visible {
+  outline-color: #8b54bf;
+}
